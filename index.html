@@ -4,8 +4,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Ahmad Raza - Senior Software Engineer Portfolio">
-    <title>Ahmad Raza | Senior Software Engineer</title>
+    <meta name="description" content="Ahmad Raza - Senior Full Stack Software Engineer | React, Node.js, TypeScript, Angular, AWS | Remote B2B Europe">
+    <title>Ahmad Raza | Senior Full Stack Engineer | Remote B2B Europe</title>
+    <link rel="canonical" href="https://ahmadraza4466.github.io/">
+    <meta property="og:title" content="Ahmad Raza | Senior Full Stack Engineer">
+    <meta property="og:description" content="Europe-based software engineer available for remote freelance and B2B contracts.">
+    <meta property="og:url" content="https://ahmadraza4466.github.io/">
+    <meta property="og:type" content="website">
 
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -931,7 +936,17 @@
                 transition-duration: 0.001ms !important;
             }
         }
+
+        section { scroll-margin-top: 90px; }
+        .menu-toggle { display:none; background:var(--bg-card); color:white; border:1px solid var(--border); border-radius:8px; padding:.6rem 1rem; font:inherit; }
+        a:focus-visible, button:focus-visible { outline: 2px solid #a5b4fc; outline-offset: 4px; }
+        .email-btn { overflow-wrap:anywhere; max-width:100%; white-space:normal; }
+        .exp-meta, .btn-outline { color:#a5b4fc; }
+        @media(max-width:900px) { .method-card {grid-column:span 1 !important;} }
+        @media(max-width:768px) { .menu-toggle {display:block;} .nav-links.open {display:flex; position:absolute; top:100%; left:0; right:0; flex-direction:column; gap:1.4rem; padding:1.5rem; background:#18181b;} #ahmadraza {padding-top:100px !important; padding-bottom:40px !important;} .hero-content {margin-top:0;} .email-box {min-width:0;} }
+        @media(prefers-reduced-motion:reduce) { [data-aos] {opacity:1 !important; transform:none !important;} }
     </style>
+    <noscript><style>.preloader{display:none}[data-aos]{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 
 <body>
@@ -952,9 +967,11 @@
     <header id="header">
         <div class="nav-container">
             <a href="#ahmadraza" class="logo"><i class="fas fa-terminal"></i> Ahmad Raza</a>
-            <ul class="nav-links">
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+            <ul class="nav-links" id="nav-links">
                 <li><a href="#about">About</a></li>
                 <li><a href="#experience">Experience</a></li>
+                <li><a href="#services">Services</a></li>
                 <li><a href="#contact" class="nav-cta">Get in Touch</a></li>
             </ul>
         </div>
@@ -964,17 +981,16 @@
     <section id="ahmadraza" style="max-width: 100%; padding:0;">
         <div class="hero-content">
             <div data-aos="fade-down" data-aos-duration="1000">
-                <span class="hero-badge"><i class="fas fa-circle"></i> Senior Software Engineer with 6+ years</span>
+                <span class="hero-badge"><i class="fas fa-circle"></i> Senior Full Stack Engineer · 7+ years · Europe-based</span>
             </div>
             <h1 data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
-                Building scalable <span class="text-gradient">cloud-native</span> systems.
+                Building scalable <span class="text-gradient">full-stack &amp; cloud-native</span> solutions.
             </h1>
             <p data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300" style="font-size: 1.3rem; margin-bottom: 3.5rem;">
-                Contributing to BBC digital transformation initiatives via Accenture delivery team (employed by
-                MegaDev).
+                React, Node.js, TypeScript, Angular &amp; AWS. Available for long-term remote freelance and B2B engagements across Europe.
             </p>
             <div class="btn-group" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400">
-                <a href="https://www.linkedin.com/in/ahmadraza466/" target="_blank" class="btn btn-primary"><i class="fab fa-linkedin"></i>
+                <a href="https://www.linkedin.com/in/ahmadraza4466/" target="_blank" rel="noopener noreferrer" class="btn btn-primary"><i class="fab fa-linkedin"></i>
                     View LinkedIn</a>
 
                 <a href="./Ahmad%20Raza.pdf" class="btn btn-secondary" download>
@@ -996,7 +1012,7 @@
             <div class="glass-panel bento-card bento-large" data-aos="fade-up">
                 <h3><i class="fas fa-user"></i> Professional Summary</h3>
                 <p style="margin-bottom: 1rem;">
-                    I am a Senior Software Engineer with 6+ years of experience building scalable, high-performance web
+                    I am a Senior Full Stack Engineer · 7+ years · Europe-based of experience building scalable, high-performance web
                     applications across modern JavaScript ecosystems. My expertise spans full-stack development using
                     Angular (2+ to 17), Vue.js, React, and Node.js, delivering responsive single-page applications
                     (SPAs), secure RESTful APIs, and microservices-based architectures for ERP, logistics, fintech,
@@ -1005,22 +1021,20 @@
                 <p style="margin-bottom: 1rem;">
                     Over the years, I’ve collaborated with global teams and clients across Australia, Canada, Dubai,
                     Pakistan, and Europe — both in full-time and consulting capacities. I bring hands-on experience in
-                    cloud-native architectures using AWS (Lambda, DynamoDB, EC2, S3), containerized deployments with
+                    cloud-native architectures using AWS (Lambda, DynamoDB, EC2, S3, SQS, CloudWatch, CDK), containerized deployments with
                     Docker, and CI/CD automation via Jenkins and GitHub Actions. I actively contribute within Agile
                     environments, participating in Scrum ceremonies, sprint planning, and retrospectives to ensure
                     continuous improvement and high-quality engineering delivery.
                 </p>
                 <p style="margin-bottom: 1.5rem;">
-                    Currently based in Latvia and contributing to BBC digital initiatives as part of the Accenture
-                    delivery team, employed by MegaDev. Open to senior-level full-stack or backend-focused opportunities
-                    across Europe (remote, hybrid, or relocation).
+                    Based in Europe and experienced in full-time B2B engagements with international engineering teams. Open to long-term remote freelance contracts, B2B engagements and technical consulting across Europe.
                 </p>
 
                 <h4 style="color: white; margin-bottom: 0.8rem; font-size: 1.1rem; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 1rem;">
-                    Measurable Impact</h4>
+                    Engineering Focus</h4>
                 <ul style="list-style: none; color: var(--text-muted); font-size: 1.05rem;">
-                    <li style="margin-bottom: 0.5rem;"><i class="fas fa-check-circle" style="color: #10b981; margin-right: 8px;"></i> Improved deployment efficiency by 30%.</li>
-                    <li style="margin-bottom: 0.5rem;"><i class="fas fa-check-circle" style="color: #10b981; margin-right: 8px;"></i> Optimized API response time by over 25%.
+                    <li style="margin-bottom: 0.5rem;"><i class="fas fa-check-circle" style="color: #10b981; margin-right: 8px;"></i> Improving deployment efficiency through CI/CD automation.</li>
+                    <li style="margin-bottom: 0.5rem;"><i class="fas fa-check-circle" style="color: #10b981; margin-right: 8px;"></i> Optimising API performance and application responsiveness.
                     </li>
                     <li><i class="fas fa-check-circle" style="color: #10b981; margin-right: 8px;"></i> Contributed to
                         resilient, highly scalable enterprise systems.</li>
@@ -1032,7 +1046,7 @@
                 <div class="tech-tags">
                     <span class="tech-tag">Angular (2+ - 17+)</span>
                     <span class="tech-tag">Vue.js</span>
-                    <span class="tech-tag">React</span>
+                    <span class="tech-tag">React</span><span class="tech-tag">Next.js</span>
                     <span class="tech-tag">TypeScript</span>
                     <span class="tech-tag">JavaScript (ES6+)</span>
                     <span class="tech-tag">Bootstrap</span>
@@ -1046,7 +1060,7 @@
                 <h3><i class="fas fa-server"></i> Backend</h3>
                 <div class="tech-tags">
                     <span class="tech-tag">Node.js</span>
-                    <span class="tech-tag">Express.js</span>
+                    <span class="tech-tag">Express.js</span><span class="tech-tag">Java</span><span class="tech-tag">Spring Boot</span>
                     <span class="tech-tag">REST APIs</span>
                     <span class="tech-tag">Microservices</span>
                 </div>
@@ -1055,7 +1069,7 @@
             <div class="glass-panel bento-card" data-aos="fade-up" data-aos-delay="300">
                 <h3><i class="fas fa-cloud"></i> Cloud & DevOps</h3>
                 <div class="tech-tags">
-                    <span class="tech-tag">AWS (Lambda, DynamoDB, EC2, S3)</span>
+                    <span class="tech-tag">AWS (Lambda, DynamoDB, EC2, S3, SQS, CloudWatch, CDK)</span>
                     <span class="tech-tag">Docker</span>
                     <span class="tech-tag">Jenkins</span>
                     <span class="tech-tag">GitHub Actions</span>
@@ -1083,7 +1097,7 @@
                     <span class="tech-tag">Agile</span>
                     <span class="tech-tag">Scrum</span>
                     <span class="tech-tag">Retrospectives</span>
-                    <span class="tech-tag">TDD</span>
+                    <span class="tech-tag">TDD</span><span class="tech-tag">Jest</span><span class="tech-tag">Vitest</span>
                 </div>
             </div>
         </div>
@@ -1101,7 +1115,7 @@
                 <h4 class="exp-company">Accenture</h4>
                 <div class="exp-meta">
                     <span><i class="far fa-calendar-alt"></i> Jan 2026 – Present</span>
-                    <span><i class="fas fa-map-marker-alt"></i> Riga, Latvia · Hybrid</span>
+                    <span><i class="fas fa-map-marker-alt"></i> B2B Contractor via MeGaDev OÜ</span>
                 </div>
                 <ul class="exp-details">
                     <li>Engaged through MeGaDev OÜ to deliver software engineering services for BBC digital transformation initiatives, contributing as part of the Accenture delivery team.</li>
@@ -1123,7 +1137,7 @@
                 <h4 class="exp-company">Arvensys Technologies</h4>
                 <div class="exp-meta">
                     <span><i class="far fa-calendar-alt"></i> May 2023 – Dec 2025</span>
-                    <span><i class="fas fa-globe"></i> Australia · Remote</span>
+                    <span><i class="fas fa-globe"></i> Australia · Remote · B2B via Maximize Solution</span>
                 </div>
                 <ul class="exp-details">
                     <li>Engaged through Maximize Solution to deliver software engineering services for Arvensys Technologies, Australia, supporting remote enterprise application development.</li>
@@ -1159,6 +1173,8 @@
         </div>
     </section>
 
+<section id="services"><div class="section-header"><h2 class="section-title">Services</h2></div><div class="about-grid"><article class="glass-panel bento-card"><h3>Custom Software Development</h3><p>Maintainable software tailored to business requirements.</p></article><article class="glass-panel bento-card"><h3>Full Stack Development</h3><p>React, Angular, TypeScript and Node.js applications.</p></article><article class="glass-panel bento-card"><h3>Web Development</h3><p>Responsive interfaces and reusable components.</p></article><article class="glass-panel bento-card"><h3>Cloud Application Development</h3><p>AWS, serverless and event-driven solutions.</p></article><article class="glass-panel bento-card"><h3>SaaS Development</h3><p>Scalable web platforms and API integrations.</p></article><article class="glass-panel bento-card"><h3>IT Consulting</h3><p>Technical problem-solving, modernisation and delivery support.</p></article></div></section>
+<section id="interests"><div class="section-header"><h2 class="section-title">AI &amp; Emerging Technologies</h2></div><div class="glass-panel bento-card"><h3>Continuous learning</h3><p>Using AI-assisted tools for software development, debugging and personal projects. Exploring AI and machine learning fundamentals, with an interest in Forward Deployed Engineering (FDE) and customer-focused technical solutions.</p></div></section>
     <section id="contact" data-aos="fade-up">
         <div class="glass-panel contact-panel" style="padding: 4rem; overflow: hidden; position: relative;">
             <div class="contact-container" style="position: relative; z-index: 2;">
@@ -1166,13 +1182,12 @@
                     <h2 class="section-title" style="font-size: 2.5rem; margin-bottom: 1rem;">Let's build something
                         <span class="text-gradient">together.</span>
                     </h2>
-                    <p>Open to senior-level full-stack or backend-focused opportunities across Europe (remote, hybrid,
-                        or relocation).</p>
+                    <p>Open to long-term remote freelance contracts, B2B engagements and technical consulting across Europe.</p>
                     <div style="margin-top: 2rem;">
                         <h4 style="color: white; margin-bottom: 0.5rem; font-size: 1.1rem;"><i class="fas fa-map-pin" style="color: var(--accent-main); margin-right: 8px;"></i> Location Details</h4>
-                        <p style="margin-bottom: 0.4rem;">📍 Latvia</p>
-                        <p style="margin-bottom: 0.4rem;">✈️ Open to relocation within Europe</p>
-                        <p style="font-size: 0.95rem;">🖥️ Available for remote/hybrid roles</p>
+                        <p style="margin-bottom: 0.4rem;">📍 Europe-based</p>
+                        <p style="margin-bottom: 0.4rem;">🤝 Freelance &amp; B2B engagements</p>
+                        <p style="font-size: 0.95rem;">🖥️ Available for remote roles</p>
                     </div>
                 </div>
 
@@ -1187,8 +1202,9 @@
 
     <footer>
         <div class="social-links">
-            <a href="https://www.linkedin.com/in/ahmadraza466/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
-            <a href="mailto:ahmadraza4466@gmail.com"><i class="fas fa-envelope"></i></a>
+            <a href="https://github.com/ahmadraza4466" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a aria-label="LinkedIn" href="https://www.linkedin.com/in/ahmadraza4466/" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in"></i></a>
+            <a aria-label="Email" href="mailto:ahmadraza4466@gmail.com"><i class="fas fa-envelope"></i></a>
         </div>
         <p>&copy; 2026 Ahmad Raza. All rights reserved.</p>
     </footer>
@@ -1200,6 +1216,14 @@
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
 
     <script>
+        const menu = document.querySelector('.menu-toggle');
+        const nav = document.getElementById('nav-links');
+        function closeMenu() { nav.classList.remove('open'); menu.setAttribute('aria-expanded','false'); }
+        menu.addEventListener('click', () => { menu.setAttribute('aria-expanded', String(nav.classList.toggle('open'))); });
+        nav.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
+        document.addEventListener('keydown', e => { if(e.key === 'Escape') closeMenu(); });
+        setTimeout(() => document.getElementById('preloader').classList.add('hide'), 2500);
+        if (!window.AOS) document.querySelectorAll('[data-aos]').forEach(el => el.removeAttribute('data-aos'));
         // Preloader
         window.addEventListener('load', () => {
             const preloader = document.getElementById('preloader');
@@ -1209,7 +1233,7 @@
         });
 
         // Init AOS
-        AOS.init({
+        if (window.AOS) AOS.init({
             duration: 900,
             once: true,
             offset: 80,
@@ -1236,7 +1260,7 @@
                 if (!target) return;
 
                 e.preventDefault();
-                target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                target.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
 
                 history.pushState("", document.title, window.location.pathname + window.location.search);
             });
@@ -1250,4 +1274,5 @@
             document.body.style.setProperty('--mouse-y', `${y}%`);
         });
     </script>
-</body
+</body>
+</html>
