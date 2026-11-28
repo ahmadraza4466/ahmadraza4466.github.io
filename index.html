@@ -1191,11 +1191,27 @@
                     </div>
                 </div>
 
-                <div class="email-box" style="display: flex; align-items: center; justify-content: center; background: rgba(255, 255, 255, 0.02); border: 1px solid var(--border); border-radius: 16px; padding: 3rem;">
-                    <a href="mailto:ahmadraza4466@gmail.com" class="btn btn-primary email-btn" style="font-size: 1.2rem; padding: 1.2rem 2.5rem;">
-                        <i class="fas fa-envelope"></i> ahmadraza4466@gmail.com
-                    </a>
-                </div>
+              <div class="email-box" style="display:flex; flex-direction:column; align-items:center; justify-content:center; gap:20px; background:rgba(255,255,255,0.02); border:1px solid var(--border); border-radius:16px; padding:2rem;">
+
+    <p style="color:white; font-size:1.1rem; user-select:all; overflow-wrap:anywhere;">
+        ahmadraza4466@gmail.com
+    </p>
+
+    <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:12px;">
+
+        <a href="mailto:ahmadraza4466@gmail.com"
+           class="btn btn-primary">
+            <i class="fas fa-envelope"></i> Send Email
+        </a>
+
+        <button type="button" class="btn btn-primary"
+            onclick="navigator.clipboard.writeText('ahmadraza4466@gmail.com').then(() => { this.innerHTML = '<i class=&quot;fas fa-check&quot;></i> Copied!'; setTimeout(() => { this.innerHTML = '<i class=&quot;fas fa-copy&quot;></i> Copy Email'; }, 2000); }).catch(() => alert('Please copy the email address manually.'))">
+            <i class="fas fa-copy"></i> Copy Email
+        </button>
+
+    </div>
+</div>
+
             </div>
         </div>
     </section>
